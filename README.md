@@ -156,3 +156,9 @@ python -m http.server 8080
 ## 📄 授權
 
 © 2025 鄭弘翊 · Per aspera ad astra
+
+---
+
+## 💬 AI 聊天紀錄
+
+本專案的開發過程中使用了 AI 輔助開發。完整的對話紀錄（包含需求討論、設計決策與程式碼生成過程）已整理於 [`chat_history.md`](chat_history.md)，歡迎參閱。
